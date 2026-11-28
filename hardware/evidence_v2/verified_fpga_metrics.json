@@ -1,0 +1,62 @@
+[
+  {
+    "all_reported_clocks": [
+      {
+        "achieved_mhz": 3.1991195678710938,
+        "clock": "clk",
+        "constraint_mhz": 100.0
+      }
+    ],
+    "clock": {
+      "achieved_mhz": 3.1991195678710938,
+      "clock": "clk",
+      "constraint_mhz": 100.0
+    },
+    "label": "B3_OLD4",
+    "resources_used": {
+      "MULT18X18D": 10,
+      "TRELLIS_COMB": 16258,
+      "TRELLIS_FF": 6404
+    }
+  },
+  {
+    "all_reported_clocks": [
+      {
+        "achieved_mhz": 2.8483617305755615,
+        "clock": "clk",
+        "constraint_mhz": 100.0
+      }
+    ],
+    "clock": {
+      "achieved_mhz": 2.8483617305755615,
+      "clock": "clk",
+      "constraint_mhz": 100.0
+    },
+    "label": "B3_NEW5",
+    "resources_used": {
+      "MULT18X18D": 12,
+      "TRELLIS_COMB": 26001,
+      "TRELLIS_FF": 6917
+    }
+  },
+  {
+    "all_reported_clocks": [
+      {
+        "achieved_mhz": 33.876487731933594,
+        "clock": "$glbnet$clk$TRELLIS_IO_IN",
+        "constraint_mhz": 100.0
+      }
+    ],
+    "clock": {
+      "achieved_mhz": 33.876487731933594,
+      "clock": "$glbnet$clk$TRELLIS_IO_IN",
+      "constraint_mhz": 100.0
+    },
+    "label": "H7_STATIC",
+    "resources_used": {
+      "MULT18X18D": 11,
+      "TRELLIS_COMB": 20712,
+      "TRELLIS_FF": 8623
+    }
+  }
+]

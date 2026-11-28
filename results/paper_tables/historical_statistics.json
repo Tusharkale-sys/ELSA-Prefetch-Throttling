@@ -1,0 +1,280 @@
+{
+  "additional_statistic_checks": 210,
+  "bootstrap_draws": 20000,
+  "bootstrap_unit": "matched_workload",
+  "checks": {
+    "E1A/1600/NEW5/A1": {
+      "ci95": [
+        0.22579572060949313,
+        1.8024948730242973
+      ],
+      "estimate": 0.9513867157922209,
+      "historical_report_line": "RATE=1600 GM_GAIN=  +0.95139% MEDIAN= +0.07887% W/T/L=15/01/08 SIGN_P=0.210040 BOOT95=[+0.22580%,+1.80249%]",
+      "match_at_reported_precision": true
+    },
+    "E1A/1600/NEW5/F0": {
+      "ci95": [
+        0.35950297465954506,
+        1.398799934787763
+      ],
+      "estimate": 0.8376059233792371,
+      "historical_report_line": "RATE=1600 GM_GAIN=  +0.83761% MEDIAN= +0.11875% W/T/L=19/02/03 SIGN_P=0.000855 BOOT95=[+0.35950%,+1.39880%]",
+      "match_at_reported_precision": true
+    },
+    "E1A/1600/NEW5/OLD4": {
+      "ci95": [
+        -0.13753370811208568,
+        0.33954357824504566
+      ],
+      "estimate": 0.04787783476032239,
+      "historical_report_line": "RATE=1600 GM_GAIN=  +0.04788% MEDIAN= -0.01792% W/T/L=07/03/14 SIGN_P=0.189247 BOOT95=[-0.13753%,+0.33954%]",
+      "match_at_reported_precision": true
+    },
+    "E1A/1600/OLD4/A1": {
+      "ci95": [
+        0.24882495038970964,
+        1.7015003047134925
+      ],
+      "estimate": 0.9030765075538523,
+      "historical_report_line": "RATE=1600 GM_GAIN=  +0.90308% MEDIAN= +0.23075% W/T/L=17/01/06 SIGN_P=0.034690 BOOT95=[+0.24882%,+1.70150%]",
+      "match_at_reported_precision": true
+    },
+    "E1A/400/NEW5/A1": {
+      "ci95": [
+        1.3607684956221373,
+        8.452085064690959
+      ],
+      "estimate": 4.179088571371641,
+      "historical_report_line": "RATE= 400 GM_GAIN=  +4.17909% MEDIAN= +0.32085% W/T/L=20/01/03 SIGN_P=0.000488 BOOT95=[+1.36077%,+8.45209%]",
+      "match_at_reported_precision": true
+    },
+    "E1A/400/NEW5/F0": {
+      "ci95": [
+        -0.612188639203084,
+        1.3653274221408473
+      ],
+      "estimate": 0.3422629940109163,
+      "historical_report_line": "RATE= 400 GM_GAIN=  +0.34226% MEDIAN= +0.03897% W/T/L=14/02/08 SIGN_P=0.286279 BOOT95=[-0.61219%,+1.36533%]",
+      "match_at_reported_precision": true
+    },
+    "E1A/400/NEW5/OLD4": {
+      "ci95": [
+        -0.06955580588363072,
+        1.1332424294964616
+      ],
+      "estimate": 0.420506855092561,
+      "historical_report_line": "RATE= 400 GM_GAIN=  +0.42051% MEDIAN= -0.00078% W/T/L=08/03/13 SIGN_P=0.383310 BOOT95=[-0.06956%,+1.13324%]",
+      "match_at_reported_precision": true
+    },
+    "E1A/400/OLD4/A1": {
+      "ci95": [
+        1.278105091330944,
+        7.423040329987971
+      ],
+      "estimate": 3.7428428057057475,
+      "historical_report_line": "RATE= 400 GM_GAIN=  +3.74284% MEDIAN= +0.40605% W/T/L=22/01/01 SIGN_P=0.000006 BOOT95=[+1.27811%,+7.42304%]",
+      "match_at_reported_precision": true
+    },
+    "E1A/800/NEW5/A1": {
+      "ci95": [
+        0.5836404405572547,
+        4.451283276952073
+      ],
+      "estimate": 2.1656856825526023,
+      "historical_report_line": "RATE= 800 GM_GAIN=  +2.16569% MEDIAN= +0.21655% W/T/L=19/01/04 SIGN_P=0.002599 BOOT95=[+0.58364%,+4.45128%]",
+      "match_at_reported_precision": true
+    },
+    "E1A/800/NEW5/F0": {
+      "ci95": [
+        0.09122295361746567,
+        1.1716273343585177
+      ],
+      "estimate": 0.5699643875597636,
+      "historical_report_line": "RATE= 800 GM_GAIN=  +0.56996% MEDIAN= +0.06153% W/T/L=18/02/04 SIGN_P=0.004344 BOOT95=[+0.09122%,+1.17163%]",
+      "match_at_reported_precision": true
+    },
+    "E1A/800/NEW5/OLD4": {
+      "ci95": [
+        -0.14344990163188776,
+        0.5405278891005608
+      ],
+      "estimate": 0.14084031644997522,
+      "historical_report_line": "RATE= 800 GM_GAIN=  +0.14084% MEDIAN= -0.02795% W/T/L=05/03/16 SIGN_P=0.026604 BOOT95=[-0.14345%,+0.54053%]",
+      "match_at_reported_precision": true
+    },
+    "E1A/800/OLD4/A1": {
+      "ci95": [
+        0.5883746904938324,
+        4.114145469434078
+      ],
+      "estimate": 2.0219975783147155,
+      "historical_report_line": "RATE= 800 GM_GAIN=  +2.02200% MEDIAN= +0.26031% W/T/L=20/01/03 SIGN_P=0.000488 BOOT95=[+0.58837%,+4.11415%]",
+      "match_at_reported_precision": true
+    },
+    "E2/F0_vs_A1": {
+      "ci95": [
+        1.302925963179904,
+        8.383250706009889
+      ],
+      "estimate": 4.277439739216474,
+      "historical_report_line": "F0_vs_A1 N=24 GM=+4.27744% MEDIAN=+0.71926% W/T/L=17/1/6 SIGN_P=0.034690 WORKLOAD_BOOT95=[+1.30293%,+8.38325%]",
+      "match_at_reported_precision": true
+    },
+    "E2/NEW5_vs_A1": {
+      "ci95": [
+        1.6747731253864968,
+        8.334612841928644
+      ],
+      "estimate": 4.459348832923113,
+      "historical_report_line": "NEW5_vs_A1 N=24 GM=+4.45935% MEDIAN=+1.16405% W/T/L=21/1/2 SIGN_P=0.000066 WORKLOAD_BOOT95=[+1.67477%,+8.33461%]",
+      "match_at_reported_precision": true
+    },
+    "E2/NEW5_vs_F0": {
+      "ci95": [
+        -0.4319882770273896,
+        0.8491479995351973
+      ],
+      "estimate": 0.17444721903564972,
+      "historical_report_line": "NEW5_vs_F0 N=24 GM=+0.17445% MEDIAN=+0.01225% W/T/L=14/2/8 SIGN_P=0.286279 WORKLOAD_BOOT95=[-0.43199%,+0.84915%]",
+      "match_at_reported_precision": true
+    },
+    "E2/NEW5_vs_OLD4": {
+      "ci95": [
+        -0.13297875754712257,
+        1.9651043277015618
+      ],
+      "estimate": 0.6814846360539005,
+      "historical_report_line": "NEW5_vs_OLD4 N=24 GM=+0.68148% MEDIAN=+0.00000% W/T/L=10/3/11 SIGN_P=1.000000 WORKLOAD_BOOT95=[-0.13298%,+1.96510%]",
+      "match_at_reported_precision": true
+    },
+    "E2/OLD4_vs_A1": {
+      "ci95": [
+        1.5622247585696654,
+        6.916188673443879
+      ],
+      "estimate": 3.7522928972745437,
+      "historical_report_line": "OLD4_vs_A1 N=24 GM=+3.75229% MEDIAN=+1.37001% W/T/L=22/1/1 SIGN_P=0.000006 WORKLOAD_BOOT95=[+1.56222%,+6.91619%]",
+      "match_at_reported_precision": true
+    },
+    "P3/400/1600": {
+      "ci95": [
+        -17.466776295017564,
+        3.5579280459780454
+      ],
+      "estimate": -7.199599895195209,
+      "historical_report_line": "TREND=400_TO_1600 PAIRED_N=23 MEAN_DELTA_PP=-7.19960 MEDIAN_DELTA_PP=-1.41200 DECLINE/TIE/INCREASE=16/4/3 SIGN_TWO_SIDED_P=0.004425 WORKLOAD_BOOT95_PP=[-17.46678,+3.55793]",
+      "match_at_reported_precision": true
+    },
+    "P3/400/800": {
+      "ci95": [
+        -8.446511854242315,
+        7.215048553417324
+      ],
+      "estimate": -1.6159782533645186,
+      "historical_report_line": "TREND=400_TO_800 PAIRED_N=23 MEAN_DELTA_PP=-1.61598 MEDIAN_DELTA_PP=-0.35300 DECLINE/TIE/INCREASE=12/5/6 SIGN_TWO_SIDED_P=0.237885 WORKLOAD_BOOT95_PP=[-8.44651,+7.21505]",
+      "match_at_reported_precision": true
+    },
+    "P3/800/1600": {
+      "ci95": [
+        -11.686722597130249,
+        -1.1852623365798791
+      ],
+      "estimate": -5.583621641830689,
+      "historical_report_line": "TREND=800_TO_1600 PAIRED_N=23 MEAN_DELTA_PP=-5.58362 MEDIAN_DELTA_PP=-0.82418 DECLINE/TIE/INCREASE=13/5/5 SIGN_TWO_SIDED_P=0.096252 WORKLOAD_BOOT95_PP=[-11.68672,-1.18526]",
+      "match_at_reported_precision": true
+    },
+    "P6/E1_400": {
+      "ci95": [
+        -0.07015375564553572,
+        1.1390630593738558
+      ],
+      "estimate": 0.420506855092561,
+      "historical_report_line": "E1_400_NEW5_vs_OLD4 N=24 GM=+0.42051% MEDIAN=-0.00078% W/T/L=8/3/13 SIGN_P=0.383310 WORKLOAD_BOOT95=[-0.07015%,+1.13906%]",
+      "match_at_reported_precision": true
+    },
+    "P6/E2_400": {
+      "ci95": [
+        -0.13195961929004227,
+        1.9646083438563782
+      ],
+      "estimate": 0.6814846360539005,
+      "historical_report_line": "E2_400_NEW5_vs_OLD4 N=24 GM=+0.68148% MEDIAN=+0.00000% W/T/L=10/3/11 SIGN_P=1.000000 WORKLOAD_BOOT95=[-0.13196%,+1.96461%]",
+      "match_at_reported_precision": true
+    },
+    "P6/EXCLUDE_BOTH": {
+      "ci95": [
+        -0.22942946327103164,
+        0.018502264462957357
+      ],
+      "estimate": -0.07901142277479366,
+      "historical_report_line": "E2_P6_EXCLUDE_BOTH N=22 GM=-0.07901% MEDIAN=-0.00029% W/T/L=8/3/11 SIGN_P=0.647606 WORKLOAD_BOOT95=[-0.22943%,+0.01850%]",
+      "match_at_reported_precision": true
+    },
+    "P6/EXCLUDE_MCF": {
+      "ci95": [
+        -0.1844215050858985,
+        0.7657490689370082
+      ],
+      "estimate": 0.18138265489248567,
+      "historical_report_line": "E2_P6_EXCLUDE_MCF N=23 GM=+0.18138% MEDIAN=+0.00000% W/T/L=9/3/11 SIGN_P=0.823803 WORKLOAD_BOOT95=[-0.18442%,+0.76575%]",
+      "match_at_reported_precision": true
+    },
+    "P6/EXCLUDE_XALANCBMK": {
+      "ci95": [
+        -0.1840153971644999,
+        1.5885036817286313
+      ],
+      "estimate": 0.45290042422027843,
+      "historical_report_line": "E2_P6_EXCLUDE_XALANCBMK N=23 GM=+0.45290% MEDIAN=+0.00000% W/T/L=9/3/11 SIGN_P=0.823803 WORKLOAD_BOOT95=[-0.18402%,+1.58850%]",
+      "match_at_reported_precision": true
+    },
+    "P6/paired": {
+      "ci95": [
+        -0.10613609803051308,
+        0.8774616875758038
+      ],
+      "estimate": 0.25988494694408587,
+      "historical_report_line": "P6_PAIRED_ARCHITECTURE_GAIN_RATIO_CHANGE=+0.25988% GM_DIFFERENCE_IN_PERCENTAGE_POINTS=+0.26098 WORKLOAD_BOOT95_RATIO_CHANGE=[-0.10614%,+0.87746%] DIRECTIONAL=YES",
+      "match_at_reported_precision": true
+    },
+    "P7": {
+      "ci95": [
+        -0.13488139077223923,
+        2.0654756017051707
+      ],
+      "estimate": 0.7182915313280053,
+      "historical_report_line": "P7_OLD4_MINUS_NEW5_SHORTFALL=+0.71829_PERCENTAGE_POINTS WORKLOAD_BOOT95=[-0.13488,+2.06548] P7_DIRECTIONAL=YES",
+      "match_at_reported_precision": true
+    },
+    "P8": {
+      "ci95": [
+        -5.680740824452982,
+        9.710300389661601
+      ],
+      "estimate": 0.6449893472800738,
+      "historical_report_line": "P8_PAIRED_VALID_N=23 MEAN_E2_MINUS_E1_PP=+0.64499 MEDIAN_PP=-0.65710 INCREASE/TIE/DECREASE=7/2/14 SIGN_P=0.189247 WORKLOAD_BOOT95_PP=[-5.68074,+9.71030]",
+      "match_at_reported_precision": true
+    }
+  },
+  "endpoint_indices": [
+    500,
+    19499
+  ],
+  "intervals_verified": 28,
+  "oracle_tied_counts": {
+    "F0": 2,
+    "F1": 2,
+    "F2": 1,
+    "F4": 1,
+    "F8": 1
+  },
+  "oracle_winner_counts": {
+    "F0": 7,
+    "F1": 8,
+    "F2": 3,
+    "F4": 4,
+    "F8": 0
+  },
+  "schema": "elsa-v2-historical-statistics-v1",
+  "scope": "E1-A/E2 historical statistics at reported precision; not a new experiment"
+}

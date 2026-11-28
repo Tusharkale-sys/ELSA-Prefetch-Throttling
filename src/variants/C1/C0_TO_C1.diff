@@ -1,0 +1,11 @@
+--- src/prefetcher/sberti.cc
++++ src/variants/C1/prefetcher/sberti.cc
+@@ -174,7 +174,7 @@
+         for (int a = 0; a < SB_RL_NUM_ACTIONS; a++)
+             rl_qtable[s][a] = 0.0;
+     rl_state = 0;
+-    rl_action = 1;
++    rl_action = 3;
+     rl_degree = 8;
+     rl_access_counter = 0;
+     rl_pref_issued = 0;

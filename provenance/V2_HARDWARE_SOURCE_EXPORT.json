@@ -1,0 +1,241 @@
+{
+  "byte_identical_exports": 14,
+  "new_builds": 0,
+  "new_hardware_replays": 0,
+  "new_simulations": 0,
+  "new_synthesis_runs": 0,
+  "path_sanitized_exports": 6,
+  "records": [
+    {
+      "original_bytes": 9906,
+      "original_frozen_relative_path": "checkpoints/berti_t1_t6_round4c3_matched_synthesis_contract_frozen_20260929_133402/rtl/OLD4_elsa_controller.sv",
+      "original_sha256": "b51213ef991957a99278b6843a52ecfee2121ad1aec102c4487f48979befc591",
+      "public_bytes": 9906,
+      "public_file": "hardware/evidence_v2/B3/OLD4/OLD4_elsa_controller.sv",
+      "public_sha256": "b51213ef991957a99278b6843a52ecfee2121ad1aec102c4487f48979befc591",
+      "transformation": "byte_identical"
+    },
+    {
+      "original_bytes": 10046,
+      "original_frozen_relative_path": "checkpoints/berti_t1_t6_round4c3_matched_synthesis_contract_frozen_20260929_133402/rtl/NEW5_elsa_controller.sv",
+      "original_sha256": "0ab7d9ca83263d302ab6b86657e06699e76b05bbe94fd2fc463a5e1996a73fb0",
+      "public_bytes": 10046,
+      "public_file": "hardware/evidence_v2/B3/NEW5/NEW5_elsa_controller.sv",
+      "public_sha256": "0ab7d9ca83263d302ab6b86657e06699e76b05bbe94fd2fc463a5e1996a73fb0",
+      "transformation": "byte_identical"
+    },
+    {
+      "original_bytes": 1997343,
+      "original_frozen_relative_path": "results/elsa_t1_t6_round4c4_matched_synthesis_execution_20260929_133731/OLD4/elsa_ecp5_85k_report.json",
+      "original_sha256": "ce70dbbd1cf302f162a17cfb4a0c974882d8a0b4551e41aa200df23c19fd26de",
+      "public_bytes": 1988012,
+      "public_file": "hardware/evidence_v2/B3/OLD4/elsa_ecp5_85k_report.json",
+      "public_sha256": "b481ff3b92a15c86ec5627530f79e35caee89cde03cb305880d5d65e1ec53973",
+      "transformation": "path_prefix_substitution"
+    },
+    {
+      "original_bytes": 2298700,
+      "original_frozen_relative_path": "results/elsa_t1_t6_round4c4_matched_synthesis_execution_20260929_133731/NEW5/elsa_ecp5_85k_report.json",
+      "original_sha256": "1cd203be06f4a7d3ee799ab65bcb2c091844101fedc8316e8052995432827b5a",
+      "public_bytes": 2289462,
+      "public_file": "hardware/evidence_v2/B3/NEW5/elsa_ecp5_85k_report.json",
+      "public_sha256": "215ba905615f9c269f029e96a36b2ba93832b9298d95586822d22f4f39f09652",
+      "transformation": "path_prefix_substitution"
+    },
+    {
+      "original_bytes": 272,
+      "original_frozen_relative_path": "checkpoints/berti_t1_t6_round4c5_hardware_result_closed_frozen_20260929_141115/HARDWARE_SUMMARY.tsv",
+      "original_sha256": "673d9493329c2207924dcdcb5a2032632cc68931d8f7991c93af4edfd9140f73",
+      "public_bytes": 272,
+      "public_file": "hardware/evidence_v2/B3/HARDWARE_SUMMARY.tsv",
+      "public_sha256": "673d9493329c2207924dcdcb5a2032632cc68931d8f7991c93af4edfd9140f73",
+      "transformation": "byte_identical"
+    },
+    {
+      "original_bytes": 362,
+      "original_frozen_relative_path": "checkpoints/berti_t1_t6_round4c5_hardware_result_closed_frozen_20260929_141115/MATCHED_COMPARISON.tsv",
+      "original_sha256": "d8d2abc524e03a52136812684a4158a9e4ff7cf52e0593b6d2bee673f596cf41",
+      "public_bytes": 362,
+      "public_file": "hardware/evidence_v2/B3/MATCHED_COMPARISON.tsv",
+      "public_sha256": "d8d2abc524e03a52136812684a4158a9e4ff7cf52e0593b6d2bee673f596cf41",
+      "transformation": "byte_identical"
+    },
+    {
+      "original_bytes": 1186,
+      "original_frozen_relative_path": "checkpoints/berti_t1_t6_round4c5_hardware_result_closed_frozen_20260929_141115/INPUT_ARTIFACT_HASHES.tsv",
+      "original_sha256": "83bffea82b5493de4b3e41288ebf7693c3b18af95a0a76d37a29615df2dc73fc",
+      "public_bytes": 1186,
+      "public_file": "hardware/evidence_v2/B3/INPUT_ARTIFACT_HASHES.tsv",
+      "public_sha256": "83bffea82b5493de4b3e41288ebf7693c3b18af95a0a76d37a29615df2dc73fc",
+      "transformation": "byte_identical"
+    },
+    {
+      "original_bytes": 1295,
+      "original_frozen_relative_path": "checkpoints/berti_t1_t6_round4c5_hardware_result_closed_frozen_20260929_141115/MANIFEST.sha256",
+      "original_sha256": "d9966862bb885290c34b9db28bf8f0ea8d96136f5ab61cdc648aba3576defcd0",
+      "public_bytes": 1295,
+      "public_file": "hardware/evidence_v2/B3/ORIGINAL_MANIFEST_SNAPSHOT.txt",
+      "public_sha256": "d9966862bb885290c34b9db28bf8f0ea8d96136f5ab61cdc648aba3576defcd0",
+      "transformation": "byte_identical"
+    },
+    {
+      "original_bytes": 31102,
+      "original_frozen_relative_path": "checkpoints/berti_tecs_hw_h7d_final_matched_ecp5_frozen_20261002_175803/rtl/H7_STATIC.sv",
+      "original_sha256": "8781d57a2a8819839fea9226c4965def5c5982fe06ae79dbc31100afbf737f4f",
+      "public_bytes": 31102,
+      "public_file": "hardware/evidence_v2/H7/H7_STATIC.sv",
+      "public_sha256": "8781d57a2a8819839fea9226c4965def5c5982fe06ae79dbc31100afbf737f4f",
+      "transformation": "byte_identical"
+    },
+    {
+      "original_bytes": 229496,
+      "original_frozen_relative_path": "checkpoints/berti_tecs_hw_h7d_final_matched_ecp5_frozen_20261002_175803/reports/H7_STATIC_report.json",
+      "original_sha256": "b6e70030b45d1ae2fb71ac2f595dd345ea8cd7518525e86d0c6f07bccd8b64e0",
+      "public_bytes": 227357,
+      "public_file": "hardware/evidence_v2/H7/H7_STATIC_report.json",
+      "public_sha256": "76f656f89524e785340b74493df2cd49b93a9e3a60c7ddbc3ef7e58519e667ab",
+      "transformation": "path_prefix_substitution"
+    },
+    {
+      "original_bytes": 2769,
+      "original_frozen_relative_path": "results/ELSA_H7C_ISOLATED_REPLAY_CANDIDATE_20261106/independent_replay_evidence/REPLAY_RECEIPT.json",
+      "original_sha256": "42df5cd509cd1902576bd7a7b00cb9b27909a8574855858061249e544024dcc7",
+      "public_bytes": 2583,
+      "public_file": "hardware/evidence_v2/H7C/REPLAY_RECEIPT.json",
+      "public_sha256": "b660e47fa6397960cc21546e382558d4f647064528ef236bca9b3fedb919eba3",
+      "transformation": "path_prefix_substitution"
+    },
+    {
+      "original_bytes": 830,
+      "original_frozen_relative_path": "results/ELSA_H7C_ISOLATED_REPLAY_CANDIDATE_20261106/independent_replay_evidence/independent_replay.log",
+      "original_sha256": "dea3d38fd7670c20cedd9c57f2bb0f271c7cb6675059843a57027758d049cc13",
+      "public_bytes": 799,
+      "public_file": "hardware/evidence_v2/H7C/independent_replay.txt",
+      "public_sha256": "81b62788060d5f5106b18b296748a39f2db5c979e32cea6ed5ca5c9580d41957",
+      "transformation": "path_prefix_substitution"
+    },
+    {
+      "original_bytes": 41370,
+      "original_frozen_relative_path": "derivatives/ELSA_C1_INITIAL_ACTION_3_V1_PROPOSED/C1/prefetcher/sberti.cc",
+      "original_sha256": "43ffe8d4fe5f9ca67c31b13ea31c06177ba07f670edf5e9997ecef0237091033",
+      "public_bytes": 41370,
+      "public_file": "src/variants/C1/prefetcher/sberti.cc",
+      "public_sha256": "43ffe8d4fe5f9ca67c31b13ea31c06177ba07f670edf5e9997ecef0237091033",
+      "transformation": "byte_identical"
+    },
+    {
+      "original_bytes": 9251,
+      "original_frozen_relative_path": "derivatives/ELSA_C1_INITIAL_ACTION_3_V1_PROPOSED/C1/inc/sberti.h",
+      "original_sha256": "f55b6e20cd94fcde061bdaa44aeb01441f78c1a856f29ba5d44f59e1000bd62f",
+      "public_bytes": 9251,
+      "public_file": "src/variants/C1/inc/sberti.h",
+      "public_sha256": "f55b6e20cd94fcde061bdaa44aeb01441f78c1a856f29ba5d44f59e1000bd62f",
+      "transformation": "byte_identical"
+    },
+    {
+      "original_bytes": 31378,
+      "original_frozen_relative_path": "derivatives/ELSA_REMAINING_B1_B2_SINGLESHOT_V2_EXECUTION/E32_SOURCE_COPY_INVENTORY.json",
+      "original_sha256": "ced0abd7bacafce3dfc3986f6d6de81dbdd4dc511e86b7121816d8b65f905f79",
+      "public_bytes": 31378,
+      "public_file": "provenance/variants/B2/E32_SOURCE_COPY_INVENTORY.json",
+      "public_sha256": "ced0abd7bacafce3dfc3986f6d6de81dbdd4dc511e86b7121816d8b65f905f79",
+      "transformation": "byte_identical"
+    },
+    {
+      "original_bytes": 602,
+      "original_frozen_relative_path": "derivatives/ELSA_REMAINING_B1_B2_SINGLESHOT_V2_EXECUTION/E32_BUILD_RESULT.json",
+      "original_sha256": "1b68d4c6a42ecb79cf52aebcf9ee369683a069921fc3f586b578a05583492ec0",
+      "public_bytes": 602,
+      "public_file": "provenance/variants/B2/E32_BUILD_RESULT.json",
+      "public_sha256": "1b68d4c6a42ecb79cf52aebcf9ee369683a069921fc3f586b578a05583492ec0",
+      "transformation": "byte_identical"
+    },
+    {
+      "original_bytes": 5391,
+      "original_frozen_relative_path": "derivatives/ELSA_E2_2W96ROB_8ARM_BROAD24_SINGLESHOT_V1/source/inc/defs.h",
+      "original_sha256": "b8044d02cd30387eb7c62343f5f5cd8d78d32ffc862bb28eba73ceff2c0a0522",
+      "public_bytes": 5391,
+      "public_file": "src/variants/E2/inc/defs.h",
+      "public_sha256": "b8044d02cd30387eb7c62343f5f5cd8d78d32ffc862bb28eba73ceff2c0a0522",
+      "transformation": "byte_identical"
+    },
+    {
+      "original_bytes": 31230,
+      "original_frozen_relative_path": "preparation/ELSA_E2_2W96ROB_8ARM_BROAD24_FROZEN_20261119/E2_SOURCE_INVENTORY.json",
+      "original_sha256": "d8597af4b05371762ed016cbfd2a01da2afedb4bca24391b2f12b9d9161039cc",
+      "public_bytes": 31230,
+      "public_file": "provenance/variants/E2/E2_SOURCE_INVENTORY.json",
+      "public_sha256": "d8597af4b05371762ed016cbfd2a01da2afedb4bca24391b2f12b9d9161039cc",
+      "transformation": "byte_identical"
+    },
+    {
+      "original_bytes": 607,
+      "original_frozen_relative_path": "derivatives/ELSA_E2_2W96ROB_8ARM_BROAD24_SINGLESHOT_V1/BUILD_RESULT.json",
+      "original_sha256": "c34ff804c569267d3b2aab65601089ae878c0015033b0879d1fc90d6fd6f0b1f",
+      "public_bytes": 607,
+      "public_file": "provenance/variants/E2/BUILD_RESULT.json",
+      "public_sha256": "c34ff804c569267d3b2aab65601089ae878c0015033b0879d1fc90d6fd6f0b1f",
+      "transformation": "byte_identical"
+    },
+    {
+      "original_bytes": 3920,
+      "original_frozen_relative_path": "preparation/ELSA_E1A_E2_JOINT_EVIDENCE_FREEZE_20261120_V1/FREEZE_MANIFEST.json",
+      "original_sha256": "dc44ac7dcd4def357a5370e3ed9b2f859f6d34d244e27bb3f794706d4c89d3a0",
+      "public_bytes": 3672,
+      "public_file": "provenance/followup/frozen_reports/FREEZE_MANIFEST.json",
+      "public_sha256": "46faa13c5ba16f29b7f4d1211c9ab2240325661412923a55b1c4bc9b84a24216",
+      "transformation": "path_prefix_substitution"
+    },
+    {
+      "original_bytes": 14143,
+      "original_frozen_relative_path": "preparation/ELSA_E1A_E2_JOINT_EVIDENCE_FREEZE_20261120_V1/CONSOLIDATED_EVIDENCE.md",
+      "original_sha256": "59970f90eed71be761f1df3554e1a4aadb136bee2476d78862d91d0b7ad80739",
+      "previous_public_sha256": "59970f90eed71be761f1df3554e1a4aadb136bee2476d78862d91d0b7ad80739",
+      "public_bytes": 14122,
+      "public_file": "provenance/followup/frozen_reports/CONSOLIDATED_EVIDENCE.md",
+      "public_sha256": "d01dca3276bc0e099f80a98aaacac706331e49ad176951b9a7850b6445e116ae",
+      "scope_reference_line": 5,
+      "scope_reference_replacement": "neutral scope prose or consolidated negative access flag",
+      "transformation": "scope_reference_substitution"
+    },
+    {
+      "original_bytes": 2974,
+      "original_frozen_relative_path": "preparation/ELSA_E1A_E2_JOINT_EVIDENCE_FREEZE_20261120_V1/E1_021_INTEGRITY_IPC_AUDIT.txt",
+      "original_sha256": "9a1242ca7cb38da4eb73a53dab707de8f62a3cd577c2612b33e9c1040c597112",
+      "previous_public_sha256": "9a1242ca7cb38da4eb73a53dab707de8f62a3cd577c2612b33e9c1040c597112",
+      "public_bytes": 2954,
+      "public_file": "provenance/followup/frozen_reports/E1_021_INTEGRITY_IPC_AUDIT.txt",
+      "public_sha256": "91e4ac9884158da4d00a5bed3ee7f1cbaa23e70181240de6be666b079a181540",
+      "scope_reference_line": 3,
+      "scope_reference_replacement": "neutral scope prose or consolidated negative access flag",
+      "transformation": "scope_reference_substitution"
+    },
+    {
+      "original_bytes": 4567,
+      "original_frozen_relative_path": "preparation/ELSA_E1A_E2_JOINT_EVIDENCE_FREEZE_20261120_V1/E1_025_P3_ACTION_HISTOGRAM_AUDIT.txt",
+      "original_sha256": "0a50984c5e4eabce7fe76482d23331aadb71d5d7703c529b46c44d652053ac2b",
+      "previous_public_sha256": "0a50984c5e4eabce7fe76482d23331aadb71d5d7703c529b46c44d652053ac2b",
+      "public_bytes": 4560,
+      "public_file": "provenance/followup/frozen_reports/E1_025_P3_ACTION_HISTOGRAM_AUDIT.txt",
+      "public_sha256": "642ea23a43a9ef781cac42c9605c1602811f3d9be52703421c03451e5e539c51",
+      "scope_reference_line": 3,
+      "scope_reference_replacement": "neutral scope prose or consolidated negative access flag",
+      "transformation": "scope_reference_substitution"
+    },
+    {
+      "original_bytes": 7393,
+      "original_frozen_relative_path": "preparation/ELSA_E1A_E2_JOINT_EVIDENCE_FREEZE_20261120_V1/E2_008_INTEGRITY_P5_P8_AUDIT.txt",
+      "original_sha256": "b92b10186de339518c9d266412fe5a373792f63722f28721cd3f089be99597d3",
+      "previous_public_sha256": "b92b10186de339518c9d266412fe5a373792f63722f28721cd3f089be99597d3",
+      "public_bytes": 7386,
+      "public_file": "provenance/followup/frozen_reports/E2_008_INTEGRITY_P5_P8_AUDIT.txt",
+      "public_sha256": "8ffbe7d7281ea2d871daad843abbb45320d863aed5add28e046a85e862760fec",
+      "scope_reference_line": 3,
+      "scope_reference_replacement": "neutral scope prose or consolidated negative access flag",
+      "transformation": "scope_reference_substitution"
+    }
+  ],
+  "schema": "elsa-v2-hardware-source-export-v1",
+  "scope_reference_sanitized_exports": 4,
+  "source_files_authenticated": 24
+}

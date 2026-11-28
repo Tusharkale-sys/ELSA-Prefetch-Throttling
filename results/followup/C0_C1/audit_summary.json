@@ -1,0 +1,17 @@
+{
+  "dram_counter_sets_extracted": 24,
+  "executable_file_rehashes_in_this_export": 0,
+  "historical_reuses": 0,
+  "ipc_receipt_checks": 24,
+  "logical_campaign_receipt_sha256": "1c17ef1e41b668d78b95281ff2ac927d37cf34dc605de21e51e4d6741a6c8424",
+  "logical_records": 24,
+  "new_executions_in_original_campaign": 24,
+  "new_simulations_in_this_export": 0,
+  "physical_log_hashes_verified": 24,
+  "recorded_pass_statuses": 24,
+  "roi_counter_sets_verified": 24,
+  "stdout_seeds_verified": 24,
+  "study": "C0_C1",
+  "trace_file_rehashes_in_this_export": 0,
+  "unique_physical_execution_ids_within_study": 24
+}

@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "/Library/Developer/CommandLineTools/usr/bin/make",
+    "-j1",
+    "all",
+    "CXX=/Library/Developer/CommandLineTools/usr/bin/g++"
+  ],
+  "attempts": 1,
+  "binary_sha256": "2a10e4503dfa745e67b04ac680a6a6df8152d6da1bc8c96db7e647b670325b4c",
+  "build_log_sha256": "c2af2e28c04692631c955831af45441f0f3386380f302260b6b28db3654d6f69",
+  "elapsed_seconds": 41.843,
+  "failure_reasons": [],
+  "resume": false,
+  "retry": false,
+  "returncode": 0,
+  "source_derived_defs_sha256": "dbd153586b212ac35762bf8d4ea163fe8e6db6170d08d8002e873f31c838475e",
+  "status": "PASS",
+  "timed_out": false
+}

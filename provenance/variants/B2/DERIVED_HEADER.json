@@ -1,0 +1,8 @@
+{
+  "builds_performed": 0,
+  "byte_identical": true,
+  "full_portable_build_verified": false,
+  "original_relative_path": "derivatives/ELSA_REMAINING_B1_B2_SINGLESHOT_V2_EXECUTION/E32_C1/inc/defs.h",
+  "public_file": "src/variants/B2/inc/defs.h",
+  "sha256": "dbd153586b212ac35762bf8d4ea163fe8e6db6170d08d8002e873f31c838475e"
+}

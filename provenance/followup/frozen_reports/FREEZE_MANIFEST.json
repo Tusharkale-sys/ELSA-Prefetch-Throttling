@@ -1,0 +1,80 @@
+{
+  "archive_type": "RETROSPECTIVE_POSTCAMPAIGN_ANALYSIS_FREEZE_NOT_PREREGISTRATION",
+  "audit_scripts": [
+    {
+      "filename": "ELSA_E1_021_POSTCAMPAIGN_READONLY_AUDIT_V1.py",
+      "name": "E1_021_INTEGRITY_AND_IPC",
+      "sha256": "4eed091663648968a2cee2c6d825b905284f547be0df0180d09b191f10a4a12b"
+    },
+    {
+      "filename": "ELSA_E1_025_P3_ZERO_EPOCH_SAFE_READONLY_V1.py",
+      "name": "E1_025_P3_OFF_SHARE",
+      "sha256": "675df1be94824f201bd40567c9ad246c4d179d4c1ac397c447ec44388c7393eb"
+    },
+    {
+      "filename": "ELSA_E2_008_READONLY_FULL_INTEGRITY_P5_P8_V1.py",
+      "name": "E2_008_FULL_P5_TO_P8",
+      "sha256": "caa66133b8b3814581bc617774a9f3bd16c833e4cdc22479dee855d3d920a269"
+    }
+  ],
+  "created_utc": "2026-11-19T22:10:58.538464+00:00",
+  "e1_new_passed": 240,
+  "e1_reused": 48,
+  "e2_new_passed": 192,
+  "evaluation_cells": 480,
+  "files_sha256": {
+    "CONSOLIDATED_EVIDENCE.md": "59970f90eed71be761f1df3554e1a4aadb136bee2476d78862d91d0b7ad80739",
+    "E1_021_INTEGRITY_IPC_AUDIT.txt": "9a1242ca7cb38da4eb73a53dab707de8f62a3cd577c2612b33e9c1040c597112",
+    "E1_025_P3_ACTION_HISTOGRAM_AUDIT.txt": "0a50984c5e4eabce7fe76482d23331aadb71d5d7703c529b46c44d652053ac2b",
+    "E2_008_INTEGRITY_P5_P8_AUDIT.txt": "b92b10186de339518c9d266412fe5a373792f63722f28721cd3f089be99597d3"
+  },
+  "limits": [
+    "single_attempt_per_cell",
+    "workload_bootstrap_not_simulator_repetitions",
+    "E2_joint_core_cache_partition_intervention",
+    "E1_W13_zero_epochs_NA",
+    "P4_not_tested",
+    "P5_cross_architecture_not_tested"
+  ],
+  "new_simulation_attempts": 432,
+  "no_builds": true,
+  "no_new_simulations": true,
+  "original_data_written": false,
+  "original_evidence_pins": {
+    "e1_binary": {
+      "path": "${ELSA_FROZEN_ROOT}/derivatives/ELSA_C1_INITIAL_ACTION_3_V1_PROPOSED/C1/bin/champsim",
+      "sha256": "d9ef9eb497ffe4c21ddf83dcc9e4e476d8faf21f08164b428d90cbd9a9ab3695"
+    },
+    "e1_final": {
+      "path": "${ELSA_FROZEN_ROOT}/derivatives/ELSA_E1A_4ARM_DRAM_20261118_1P5G_CONTINUATION_202_TO_240_V1/CAMPAIGN_FINAL.json",
+      "sha256": "f3bcee73910c83569fa01730eb15e7826609733707425fe3ccd0a705f9e2d475"
+    },
+    "e1_manifest": {
+      "path": "${ELSA_FROZEN_ROOT}/preparation/ELSA_E1A_4ARM_DRAM_20261118_FROZEN/E1A_MANIFEST.json",
+      "sha256": "a4a6c0c44331279f5d7bec1fb32451b688f0556244719a3d0de87de5684a4695"
+    },
+    "e1_prereg": {
+      "path": "${ELSA_FROZEN_ROOT}/preparation/ELSA_E1A_4ARM_DRAM_20261118_FROZEN/E1A_PREREGISTRATION.md",
+      "sha256": "af3e7f51aa3be7015a6f58de65e82efdb10a826dc1c707154594ba0b3bf2efd5"
+    },
+    "e2_binary": {
+      "path": "${ELSA_FROZEN_ROOT}/derivatives/ELSA_E2_2W96ROB_8ARM_BROAD24_SINGLESHOT_V1/source/bin/champsim",
+      "sha256": "4f08b6d961cc402bafc21200f9b4638f3a6a69b601f45c5d9586c3f751bd0f60"
+    },
+    "e2_final": {
+      "path": "${ELSA_FROZEN_ROOT}/derivatives/ELSA_E2_2W96ROB_8ARM_BROAD24_SINGLESHOT_V1/CAMPAIGN_FINAL.json",
+      "sha256": "b206d597c9616011050d419a6fe8ddba988b8b74e134f0fe54fe94c80439c357"
+    },
+    "e2_manifest": {
+      "path": "${ELSA_FROZEN_ROOT}/preparation/ELSA_E2_2W96ROB_8ARM_BROAD24_FROZEN_20261119/E2_192CELL_MANIFEST.json",
+      "sha256": "a91ab4064ef64d157a77c7834c993cc101172d562a6c11daf279d4721ecd3436"
+    },
+    "e2_prereg": {
+      "path": "${ELSA_FROZEN_ROOT}/preparation/ELSA_E2_2W96ROB_8ARM_BROAD24_FROZEN_20261119/E2_PREREGISTRATION.md",
+      "sha256": "38c65bd462408e751e0f792c8f9a92bd2d5b2bfe91b26f2cd0a3382d6da35341"
+    }
+  },
+  "report_embedded_sha256": "59970f90eed71be761f1df3554e1a4aadb136bee2476d78862d91d0b7ad80739",
+  "reused_historical_cells": 48,
+  "schema": "ELSA_E1A_E2_POSTCAMPAIGN_EVIDENCE_FREEZE_V1"
+}
