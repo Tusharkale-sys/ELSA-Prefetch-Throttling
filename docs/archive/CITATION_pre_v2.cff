@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "ELSA: Action-Space Completeness for SARSA Prefetch Throttling in Resource-Constrained Processors"
+message: "If you use this artifact, please cite the ELSA paper and this repository."
+type: software
+authors:
+  - family-names: Kale
+    given-names: Tushar Dhananjay
+  - family-names: Ghosh
+    given-names: Soma N.
+repository-code: "https://github.com/Tusharkale-sys/ELSA-Prefetch-Throttling"
+license: GPL-3.0-only
+keywords:
+  - cache prefetching
+  - reinforcement learning
+  - SARSA
+  - computer architecture
+  - action-space completeness
+  - hardware prefetching

@@ -1,0 +1,12 @@
+{
+  "binary_sha256": "4f08b6d961cc402bafc21200f9b4638f3a6a69b601f45c5d9586c3f751bd0f60",
+  "frozen_manifest_sha256": "a91ab4064ef64d157a77c7834c993cc101172d562a6c11daf279d4721ecd3436",
+  "macro_header_sha256": "b8044d02cd30387eb7c62343f5f5cd8d78d32ffc862bb28eba73ceff2c0a0522",
+  "returncode": 0,
+  "runtime_sec": 41.098598041106015,
+  "status": "PASS_BUILD_ONCE",
+  "stderr_sha256": "d6fb5c934dc87a1577a097befe7148ad0a85af6e27ee54b53aec7cd11f8711ae",
+  "stdout_sha256": "389e1c7ab24c6ca43821c4c1e5f94772a2831761953ec3d0b34a38ad97890393",
+  "timed_out": false,
+  "utc": "2026-11-19T14:58:15.425545+00:00"
+}

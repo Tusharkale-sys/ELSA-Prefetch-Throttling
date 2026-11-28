@@ -1,0 +1,76 @@
+{
+  "architecture_macro_changes": {
+    "DECODE_WIDTH": [
+      6,
+      2
+    ],
+    "EXEC_WIDTH": [
+      6,
+      2
+    ],
+    "FETCH_WIDTH": [
+      6,
+      2
+    ],
+    "L1D_SET": [
+      64,
+      128
+    ],
+    "L1D_WAY": [
+      12,
+      4
+    ],
+    "L2C_SET": [
+      1024,
+      512
+    ],
+    "L2C_WAY": [
+      20,
+      8
+    ],
+    "LLC_SET_PER_CORE": [
+      4096,
+      1024
+    ],
+    "LLC_WAY": [
+      12,
+      8
+    ],
+    "LQ_SIZE": [
+      128,
+      32
+    ],
+    "RETIRE_WIDTH": [
+      6,
+      2
+    ],
+    "ROB_SIZE": [
+      512,
+      96
+    ],
+    "SQ_SIZE": [
+      72,
+      24
+    ]
+  },
+  "distinct_manifest_indices": 24,
+  "dram_counter_sets_extracted": 192,
+  "executable_file_rehashes_in_this_export": 0,
+  "headline_comparisons_verified": 5,
+  "historical_reuses": 0,
+  "ipc_receipt_checks": 192,
+  "logical_campaign_receipt_sha256": "b206d597c9616011050d419a6fe8ddba988b8b74e134f0fe54fe94c80439c357",
+  "logical_records": 192,
+  "manifest_only_seed_records": 0,
+  "manifest_sha256": "a91ab4064ef64d157a77c7834c993cc101172d562a6c11daf279d4721ecd3436",
+  "new_executions_in_original_campaign": 192,
+  "new_simulations_in_this_export": 0,
+  "physical_log_hashes_verified": 192,
+  "recorded_pass_statuses": 192,
+  "roi_counter_sets_verified": 192,
+  "stdout_seed_matches": 192,
+  "stdout_seeds_verified": 192,
+  "study": "E2",
+  "trace_file_rehashes_in_this_export": 0,
+  "unique_physical_execution_ids_within_study": 192
+}

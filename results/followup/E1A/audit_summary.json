@@ -1,0 +1,22 @@
+{
+  "B1_origins_through_C1": 8,
+  "direct_B1_origins": 40,
+  "dram_counter_sets_extracted": 288,
+  "executable_file_rehashes_in_this_export": 0,
+  "headline_comparisons_verified": 12,
+  "historical_reuses": 48,
+  "ipc_receipt_checks": 288,
+  "logical_campaign_receipt_sha256": "f3bcee73910c83569fa01730eb15e7826609733707425fe3ccd0a705f9e2d475",
+  "logical_records": 288,
+  "manifest_sha256": "a4a6c0c44331279f5d7bec1fb32451b688f0556244719a3d0de87de5684a4695",
+  "new_executions_in_original_campaign": 240,
+  "new_simulations_in_this_export": 0,
+  "physical_log_hashes_verified": 288,
+  "recorded_pass_statuses": 288,
+  "reuse_flag_semantics": "boolean",
+  "roi_counter_sets_verified": 288,
+  "stdout_seeds_verified": 288,
+  "study": "E1A",
+  "trace_file_rehashes_in_this_export": 0,
+  "unique_physical_execution_ids_within_study": 288
+}

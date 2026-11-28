@@ -1,0 +1,56 @@
+{
+  "result": "PASS_INDEPENDENT_H7C_REPLAY",
+  "compilations": 1,
+  "rtl_replays": 1,
+  "automatic_retries": 0,
+  "compile_argv": [
+    "/opt/homebrew/bin/iverilog",
+    "-g2012",
+    "-s",
+    "tb_h4",
+    "-o",
+    "${ELSA_FROZEN_ROOT}/results/ELSA_H7C_ISOLATED_REPLAY_CANDIDATE_20261106/build/h7c.vvp",
+    "${ELSA_FROZEN_ROOT}/results/ELSA_H7C_ISOLATED_REPLAY_CANDIDATE_20261106/src/elsa_controller_ref.sv",
+    "${ELSA_FROZEN_ROOT}/results/ELSA_H7C_ISOLATED_REPLAY_CANDIDATE_20261106/src/elsa_controller_opt_testname.sv",
+    "${ELSA_FROZEN_ROOT}/results/ELSA_H7C_ISOLATED_REPLAY_CANDIDATE_20261106/tb/tb_h7c.sv"
+  ],
+  "replay_argv": [
+    "/opt/homebrew/bin/vvp",
+    "${ELSA_FROZEN_ROOT}/results/ELSA_H7C_ISOLATED_REPLAY_CANDIDATE_20261106/build/h7c.vvp",
+    "+VECTORS=${ELSA_FROZEN_ROOT}/results/ELSA_H7C_ISOLATED_REPLAY_CANDIDATE_20261106/input/replay_vectors.txt"
+  ],
+  "binary_sha256": "fd7d216f4e89e34a618df2d24a124e8dd35f372b128d228c51aaee0bd371746f",
+  "input_sha256": {
+    "src/elsa_controller_ref.sv": "f3db118d9494ec868df659fe5ffe72ff8478fa267ebee9ddd10337270e5391c2",
+    "src/elsa_controller_opt_testname.sv": "d375bfa8b1dffaf70129a92491d869ea2c45dd4dea0547f25eff537f3b9a6a26",
+    "tb/tb_h7c.sv": "122eee267e6f9a3b48f4cb3bda9966512c1ac26cfd56492f75c45612a8498e4f",
+    "input/replay_vectors.txt": "642281aa8934097acd1b09317c3df1ddc971b61d1d61cd87e98ee9c2bed27451"
+  },
+  "observed": {
+    "H4_REPLAY_VECTOR_COUNT": "256",
+    "H4_REPLAY_EXTERNAL_MISMATCH_COUNT": "0",
+    "H4_REPLAY_Q_MISMATCH_COUNT": "0",
+    "H4_REPLAY_CACHE_MISMATCH_COUNT": "0",
+    "H4_REPLAY_EXPECTED_MISMATCH_COUNT": "0",
+    "H4_ACTION4_DEGREE0_COVERAGE_COUNT": "194",
+    "H4_REPLAY_MAX_UPDATE_LATENCY": "111",
+    "H4_STRESS_BOUNDARY_COUNT": "8",
+    "H4_STRESS_EXTERNAL_MISMATCH_COUNT": "0",
+    "H4_STRESS_Q_MISMATCH_COUNT": "0",
+    "H4_STRESS_CACHE_MISMATCH_COUNT": "0",
+    "H4_STRESS_MAX_UPDATE_LATENCY": "111",
+    "H4_TOTAL_MISMATCH_COUNT": "0",
+    "H4_EXTERNAL_TRAJECTORY_EQUIVALENCE": "PASS",
+    "H4_DEFERRED_Q_BIT_EXACT_EQUIVALENCE": "PASS",
+    "H4_CACHED_ARGMAX_EQUIVALENCE": "PASS",
+    "H4_ACTION4_DEGREE0_RUNTIME_COVERAGE": "PASS",
+    "H4_UPDATE_LATENCY_BOUND": "PASS",
+    "H4_CONTINUOUS_ACCESS_STRESS": "PASS",
+    "H4_BIT_EXACT_DEFERRED_EQUIVALENCE": "PASS"
+  },
+  "compile_log_sha256": "165c785bf8880fbd2c3696d50f212aea480af5d6564751269a13f07ef02cd953",
+  "replay_log_sha256": "dea3d38fd7670c20cedd9c57f2bb0f271c7cb6675059843a57027758d049cc13",
+  "elapsed_seconds": 1.71,
+  "frozen_files_modified_by_script": false,
+  "manuscript_modified_by_script": false
+}

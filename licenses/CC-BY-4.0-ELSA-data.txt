@@ -1,0 +1,7 @@
+ELSA original numerical data and documentation — CC BY 4.0 International
+
+Copyright (c) 2026 Tushar Dhananjay Kale and Soma N. Ghosh.
+The original material expressly listed in LICENSE_SCOPE.md is licensed under Creative Commons Attribution 4.0 International, subject to the scope stated there.
+Licence legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+Licence deed: https://creativecommons.org/licenses/by/4.0/
+This notice identifies the scoped grant; the linked legal code supplies the full licence terms. It does not relicense third-party material or replace the repository LICENSE.
